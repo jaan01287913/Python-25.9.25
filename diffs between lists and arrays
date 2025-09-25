@@ -1,0 +1,4 @@
+we dont need any modules to define list , but arrays need modules to be imported
+array stores only single datatype, list can store any datatype
+arrays have slicing , list doesn't have slicing 
+list doesn't have indexing but array have indexing 

@@ -1,0 +1,23 @@
+import random
+print("welcome to guessing game")
+try:
+    start = int(input("enter a start number:"))
+    end = int(input("enter a end number"))
+    no_of_attempts = 5
+    random_num= random.randint(start,end)
+    while True:
+        guess = int(input("enter a Guess number"))
+        if guess > random_num:
+            print(f"{guess} is too HIGH")
+            no_of_attempts -=1
+        elif guess < random_num:
+            print(f"{guess} is too LOW")
+            no_of_attempts -=1
+        else:
+            print(f"You win the game guessing {guess} number is correct")
+            break
+        if no_of_attempts <= 0:
+            print("You lost the game T.T")
+            break
+except(ValueError, TypeError) as err:
+    print(err)
